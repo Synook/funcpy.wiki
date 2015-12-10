@@ -1,5 +1,3 @@
-# Technical details
-
 As mentioned before, the compilation basically involves translating the language into Python lambdas. For example, consider the following code.
 
 ```
@@ -29,7 +27,7 @@ if __name__ == '__main__': fpy_main() # (evaluates main)
 
 As is evident, `frepeat` simply becomes a sequence of lambda functions representing the arguments to the function. Internally, identifiers are prepended with `fpy_`, while symbols are converted into their ASCII codes and prepended with `sym_`. Also note that literals are wrapped in the `lit` function, making them constant functions of their own (because functional).
 
-## Why so many lambdas?
+# Why so many lambdas?
 
 One thing that may seem odd about the translation is the amount of lambdas generated: five in total for two actual arguments in the definition of `fpy_frepeat`.
 
