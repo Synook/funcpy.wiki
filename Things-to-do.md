@@ -1,4 +1,3 @@
-# To do
 * List comprehension (not really necessary)
 * Pattern matching (not really necessary)
 * Guards (not really necessary)
