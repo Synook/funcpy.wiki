@@ -1,1 +1,1 @@
-Welcome to the funcpy wiki!
+Welcome to the [funcpy](https://github.com/Synook/funcpy/) wiki!
