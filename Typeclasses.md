@@ -1,20 +1,20 @@
+funcpy:
 ```
 Maybe => (Just value) | Nothing;
 a -> (Just 1);
 b -> Nothing;
-c v -> (? (isa v Just) (get v value) false);
+c v -> (? (isa v "Just") (get v "value") false);
 main -> (c (Just 1));
 ```
 
+Python:
 ```python
 class Type(object):
   def __init__(self, option, **values):
     self.option = option
     self.values = values
-
   def isa(self, option):
     return lambda: self.option == option
-
   def value(self, n):
     return lambda: self.values[n]
 isa = lambda: lambda type: lambda: lambda option: lambda: type.isa(option)
