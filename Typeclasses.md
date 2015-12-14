@@ -1,6 +1,6 @@
 funcpy:
 ```
-Maybe => (Just value) | Nothing;
+Maybe => (Just value) Nothing;
 a -> (Just 1);
 b -> Nothing;
 c v -> (? (isa v "Just") (get v "value") false);
