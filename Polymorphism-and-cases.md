@@ -6,4 +6,4 @@ This is enabled in funcpy through the implementation of cases, which are a poor 
 fmap f v -> (case (type v "Maybe") (<something>))
 ```
 
-would redefine `fmap`, but only if the first argument of case evaluated to `true`. Otherwise, the original definition of `fmap` would be evaluated instead. This allows for `fmap` to be defined piecemeal for any applicable type.
+would redefine `fmap` to be `<something>`, but only if the first argument of case evaluated to `true`. Otherwise, the original definition of `fmap` would be evaluated instead. This allows for `fmap` to be defined piecemeal for any applicable type.
